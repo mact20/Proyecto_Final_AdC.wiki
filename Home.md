@@ -17,6 +17,20 @@ Para poder empezar con la aplicación se necesita conocer como hacer uso de los 
 ```python
 thermometer = MLX90614(bus, address=0x5A)
 ```
+Asignamos el termómetro a la dirección de 0x5A para usarlo con el protocolo de i2c.  
+```python
+objTemperature = thermometer.get_obj_temp()
+```
+Se actualiza el valor de la temperatura.  
+```python
+print("Temperatura")
+        draw.text((x, top),       "Temperatura",  font=font, fill=255)
+        draw.text((x, top+8),     str(objTemperature) + " C",  font=font, fill=255)
+        draw.text((x, top+16),    "",  font=font, fill=255)
+        draw.text((x, top+25),    "",  font=font, fill=255)
+```
+Desplegamos el resultado en la pantalla OLED.
+
 **Sensor de Humedad y Temperatura ambiental**  
 **Acelerómetro**  
 **Giroscopio**  
