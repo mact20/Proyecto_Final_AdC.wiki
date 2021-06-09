@@ -19,7 +19,7 @@ Para poder empezar con la aplicación se necesita conocer como hacer uso de los 
 **Giroscopio**  
 ### GUi
 Para la parte de la interfaz grafica usamos la herramienta "Qt Desginer" la cual nos permitió crear una interfaz grafica de manera sencilla, poder personalizar la interfaz a nuestras necesidades. Se le agregaron 3 botones diferentes, uno para cada sensor que se usa, además de un espacio para poder mostrar el valor de el sensor seleccionado al momento.  
-![Exameple1](https://imgur.com/Ubnxpsi)  
+![Exameple1](https://i.imgur.com/Ubnxpsi.png)  
 Al ya tener el diseño listo en la plataforma de Qt Designer, se tiene que realizar los siguientes comandos en la terminal:
 ```
 $ pyuic5 -x <nameOfQtProject>.ui -o <newFile>.py
