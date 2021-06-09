@@ -13,7 +13,8 @@ La idea sobre la aplicación de este proyecto es hacer una clase de robot de res
 ## Desarrollo
 ### Uso de Sensores
 Para poder empezar con la aplicación se necesita conocer como hacer uso de los sensores que vamos a utilizar:  
-**Sensor de Temperatura a Objeto**  
+
+**1. Sensor de Temperatura a Objeto**  
 ```python
 thermometer = MLX90614(bus, address=0x5A)
 ```
@@ -31,9 +32,9 @@ print("Temperatura")
 ```
 Desplegamos el resultado en la pantalla OLED.
 
-**Sensor de Humedad y Temperatura ambiental**  
-**Acelerómetro**  
-**Giroscopio**  
+**2. Sensor de Humedad y Temperatura ambiental**  
+**3. Acelerómetro**  
+**4. Giroscopio**  
 ### GUi
 Para la parte de la interfaz grafica usamos la herramienta "Qt Desginer" la cual nos permitió crear una interfaz grafica de manera sencilla, poder personalizar la interfaz a nuestras necesidades. Se le agregaron 3 botones diferentes, uno para cada sensor que se usa, además de un espacio para poder mostrar el valor de el sensor seleccionado al momento.  
 ![Exameple1](https://i.imgur.com/Ubnxpsi.png)  
