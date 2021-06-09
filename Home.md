@@ -67,7 +67,7 @@ draw.text((x, top+8),     "X: " + str("%.2f" % accel_data['x']),  font=font, fil
 draw.text((x, top+16),    "Y: " + str("%.2f" % accel_data['y']),  font=font, fill=255)
 draw.text((x, top+25),    "Z: " + str("%.2f" % accel_data['z']),  font=font, fill=255)
 ```
-Desplegamos estos resultados en la pantalla OLED.
+Desplegamos estos resultados en la pantalla OLED.  
 **4. Giroscopio**  
 ```python
 gyro_data = mpu.get_gyro_data()
