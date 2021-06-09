@@ -36,15 +36,51 @@ Desplegamos el resultado en la pantalla OLED.
 ```python
 humiditySensor = Adafruit_DHT.DHT11
 ```
-Asignamos una variable para las lecturas del sensor
+Asignamos una variable para las lecturas del sensor.  
 ```python
 print("getting temp")
 humidity, ambientTemp = Adafruit_DHT.read_retry(humiditySensor,4)
 targetTime = time.time() + repeatTime
 ```
-Actualizamos el valor de la temperatura.
+Actualizamos el valor de la temperatura.  
+```python
+print("Humedad")
+draw.text((x, top),       "Humedad",  font=font, fill=255)
+draw.text((x, top+8),     str(humidity),  font=font, fill=255)
+draw.text((x, top+16),    "Temperatura Ambiente",  font=font, fill=255)
+draw.text((x, top+25),    str(ambientTemp),  font=font, fill=255)
+```
+Desplegamos el resultado en la pantalla OLED.  
 **3. Acelerómetro**  
+```python
+mpu = mpu6050(0x68)
+```
+El acelerómetro y giroscopio van a usar el mismo sensor; por lo tanto, su dirección en i2c va a ser la misma.
+```python
+accel_data = mpu.get_accel_data()
+```
+Actualizamos los valores del acelerometro.  
+```python
+print("Acelerometro")
+draw.text((x, top),       "Acelerometro",  font=font, fill=255)
+draw.text((x, top+8),     "X: " + str("%.2f" % accel_data['x']),  font=font, fill=255)
+draw.text((x, top+16),    "Y: " + str("%.2f" % accel_data['y']),  font=font, fill=255)
+draw.text((x, top+25),    "Z: " + str("%.2f" % accel_data['z']),  font=font, fill=255)
+```
+Desplegamos estos resultados en la pantalla OLED.
 **4. Giroscopio**  
+```python
+gyro_data = mpu.get_gyro_data()
+```
+Actualizamos los valores del giroscopio.
+```python
+print("Giroscopio")
+draw.text((x, top),       "Giroscopio",  font=font, fill=255)
+draw.text((x, top+8),     "X: " + str("%.2f" % gyro_data['x']),  font=font, fill=255)
+draw.text((x, top+16),    "Y: " + str("%.2f" % gyro_data['y']),  font=font, fill=255)
+draw.text((x, top+25),    "Z: " + str("%.2f" % gyro_data['z']),  font=font, fill=255)
+```
+Vemos los resultados en la pantalla OLED.  
 ### GUi
 Para la parte de la interfaz grafica usamos la herramienta "Qt Desginer" la cual nos permitió crear una interfaz grafica de manera sencilla, poder personalizar la interfaz a nuestras necesidades. Se le agregaron 3 botones diferentes, uno para cada sensor que se usa, además de un espacio para poder mostrar el valor de el sensor seleccionado al momento.  
 ![Exameple1](https://i.imgur.com/Ubnxpsi.png)  
