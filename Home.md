@@ -51,6 +51,7 @@ draw.text((x, top+16),    "Temperatura Ambiente",  font=font, fill=255)
 draw.text((x, top+25),    str(ambientTemp),  font=font, fill=255)
 ```
 Desplegamos el resultado en la pantalla OLED.  
+
 **3. Acelerómetro**  
 ```python
 mpu = mpu6050(0x68)
@@ -68,6 +69,7 @@ draw.text((x, top+16),    "Y: " + str("%.2f" % accel_data['y']),  font=font, fil
 draw.text((x, top+25),    "Z: " + str("%.2f" % accel_data['z']),  font=font, fill=255)
 ```
 Desplegamos estos resultados en la pantalla OLED.  
+
 **4. Giroscopio**  
 ```python
 gyro_data = mpu.get_gyro_data()
