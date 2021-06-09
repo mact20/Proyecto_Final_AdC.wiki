@@ -12,6 +12,7 @@ Este proyecto va a contar con la lectura de 3 variables físicas, en este caso v
 La idea sobre la aplicación de este proyecto es hacer una clase de robot de rescate el cual pueda detectar temperaturas humanas y así localizarlo con el uso del acelerómetro.
 ## Desarrollo
 ### GUi
+Para la parte de la interfaz grafica usamos la herramienta "Qt Desginer" la cual nos permitió crear una interfaz grafica de manera sencilla, poder personalizar la interfaz a nuestras necesidades. 
 ## Video de Funcionalidad
 ## Conclusión
 
