@@ -43,6 +43,7 @@ def press_it(self, pressed):
             self.hum.setStyleSheet("background-color: rgb(170, 170, 255);")
 ```
 Como se puede ver, en la rutina recibe el valor que el botón manda al ser presionado, dentro de cada una de las condiciones, se hace cada una de las acciones diferentes para cada botón. Una acción que hacen todos los botones es, que al ser seleccionado el botón, cambia de color para poder así demostrar que ese es el valor que se esta mostrando actualmente en la pantalla. Además cuando uno de los botones se acciona, el valor del texto se cambia al valor de dicho sensor seleccionado, para poder ser mostrado en tiempo real. 
+### Aplicación Iot
 ## Video de Funcionalidad
 ## Conclusión
 
