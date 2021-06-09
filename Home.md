@@ -25,14 +25,24 @@ objTemperature = thermometer.get_obj_temp()
 Se actualiza el valor de la temperatura.  
 ```python
 print("Temperatura")
-        draw.text((x, top),       "Temperatura",  font=font, fill=255)
-        draw.text((x, top+8),     str(objTemperature) + " C",  font=font, fill=255)
-        draw.text((x, top+16),    "",  font=font, fill=255)
-        draw.text((x, top+25),    "",  font=font, fill=255)
+draw.text((x, top),       "Temperatura",  font=font, fill=255)
+draw.text((x, top+8),     str(objTemperature) + " C",  font=font, fill=255)
+draw.text((x, top+16),    "",  font=font, fill=255)
+draw.text((x, top+25),    "",  font=font, fill=255)
 ```
 Desplegamos el resultado en la pantalla OLED.
 
 **2. Sensor de Humedad y Temperatura ambiental**  
+```python
+humiditySensor = Adafruit_DHT.DHT11
+```
+Asignamos una variable para las lecturas del sensor
+```python
+print("getting temp")
+humidity, ambientTemp = Adafruit_DHT.read_retry(humiditySensor,4)
+targetTime = time.time() + repeatTime
+```
+Actualizamos el valor de la temperatura.
 **3. Acelerómetro**  
 **4. Giroscopio**  
 ### GUi
