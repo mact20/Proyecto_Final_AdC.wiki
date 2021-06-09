@@ -14,6 +14,9 @@ La idea sobre la aplicación de este proyecto es hacer una clase de robot de res
 ### Uso de Sensores
 Para poder empezar con la aplicación se necesita conocer como hacer uso de los sensores que vamos a utilizar:  
 **Sensor de Temperatura a Objeto**  
+```python
+thermometer = MLX90614(bus, address=0x5A)
+```
 **Sensor de Humedad y Temperatura ambiental**  
 **Acelerómetro**  
 **Giroscopio**  
