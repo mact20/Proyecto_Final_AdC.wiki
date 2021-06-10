@@ -139,6 +139,9 @@ Mediante el uso de como sacar los valores de las variables por los sensores, se 
 ```
 Aplicando esto veremos este resultado:
 ![](https://imgr.co/cache/img/ff4b255c1f0be87f6f3af51a73c75171.jpg)
+### Diagrama de Conexiones
+![](https://imgr.co/cache/img/42f576d30d0d49c1d36720bdb4cde6cf.jpg)
+Tenemos de izquierda a derecha, la pantalla OLED, el Acelerómetro/Giroscopio, el sensor de Temperatura a distancia y el sensor de Temperatura y Humedad del ambiente.  
 ## Video de Funcionalidad
 ## Conclusión
 
