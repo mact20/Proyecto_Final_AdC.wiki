@@ -115,7 +115,30 @@ def press_it(self, pressed):
             self.hum.setStyleSheet("background-color: rgb(170, 170, 255);")
 ```
 Como se puede ver, en la rutina recibe el valor que el botón manda al ser presionado, dentro de cada una de las condiciones, se hace cada una de las acciones diferentes para cada botón. Una acción que hacen todos los botones es, que al ser seleccionado el botón, cambia de color para poder así demostrar que ese es el valor que se esta mostrando actualmente en la pantalla. Además cuando uno de los botones se acciona, el valor del texto se cambia al valor de dicho sensor seleccionado, para poder ser mostrado en tiempo real. 
-### Aplicación Iot
+### Aplicación IoT
+La plataforma para la aplicación en IoT va a ser la de Blynk, la cual va a ser implementada mediante una aplicación en el celular. En esta aplicación debemos hacer el diseño de un dashboard el cual va a ser el frontend del proceso, usaremos labels para digitalizar los valores de los sensores. Se necesita primero hacer conexión al dispositivo creado en Blynk, para eso necesitamos hacer uso del Auth Token que no proporcionan para asi establecer comunicación con la RaspBerry.
+```python
+import blynklib
+BLYNK_AUTH = '-csCRO5lDH1S_Kuq7Cm-njpOOrCwtU4h'
+blynk = blynklib.Blynk(BLYNK_AUTH)
+```
+Mediante el uso de como sacar los valores de las variables por los sensores, se van a hacer cambios a los labels encontrados en el dasboard de la aplicación.
+```python
+    blynk.virtual_write(0,objTemperature)
+    
+    blynk.virtual_write(1,accel_data['x'])
+    blynk.virtual_write(2,accel_data['y'])
+    blynk.virtual_write(3,accel_data['z'])
+    
+    blynk.virtual_write(4,gyro_data['x'])
+    blynk.virtual_write(5,gyro_data['y'])
+    blynk.virtual_write(6,gyro_data['z'])
+    
+    blynk.virtual_write(7,humidity)
+    blynk.virtual_write(8,ambientTemp)
+```
+Aplicando esto veremos este resultado:
+![](https://imgr.co/cache/img/ff4b255c1f0be87f6f3af51a73c75171.jpg)
 ## Video de Funcionalidad
 ## Conclusión
 
