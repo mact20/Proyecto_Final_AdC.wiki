@@ -144,5 +144,5 @@ Aplicando esto veremos este resultado:
 Tenemos de izquierda a derecha, la pantalla OLED, el Acelerómetro/Giroscopio, el sensor de Temperatura a distancia y el sensor de Temperatura y Humedad del ambiente.  
 ## Video de Funcionalidad
 ## Conclusión
-
+Gracias a la realización de este proyecto pudimos ser capaces de realizar este tipo de aplicaciones usando una simple interfaz grafica por un Qt asi como en una aplicación de IoT, también reforzamos nuestros conocimientos en el uso de la raspberry y la programación en python para el funcionamiento del proyecto. Esto fue posible gracias a las actividades y practicas realizadas a lo largo de todo el semestre en la materia de Arquitectura de Computadores, se pudo hacer uso de muchos elementos analizados en clase los cuales resultadon ser de alta utilidad.
 ***
